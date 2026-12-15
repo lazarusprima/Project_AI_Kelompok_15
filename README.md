@@ -17,7 +17,7 @@
 Proyek ini mengimplementasikan mesin inferensi **Forward Chaining** secara mandiri dalam Python menggunakan **UCI Nursery Dataset** (12.960 baris, 9 kolom). Dari delapan atribut masukan, tiga atribut (`finance`, `social`, dan `health`) digunakan sebagai kriteria penilaian utama, sedangkan lima atribut lainnya (`parents`, `has_nurs`, `form`, `children`, `housing`) disimpan sebagai fakta awal pendukung (*initial facts*).
 
 Basis pengetahuan terdiri dari:
-- **`R1–R8` (Pembentukan Fakta Antara):** Memetakan nilai kategorikal `finance`, `social`, dan `health` menjadi *intermediate facts* (`*_terpenuhi` / `*_tidak_terpenuhi`).
+- **`R1–R8` (Pembentukan Fakta Antara):** Memetakan nilai atribut `finance`, `social`, dan `health` menjadi status pemenuhan masing-masing kriteria (misalnya `finance_terpenuhi` atau `finance_tidak_terpenuhi`).
 - **`R9–R12` (Klasifikasi Akhir):** Menentukan kategori prioritas:
   - `priority`: 3 dari 3 kriteria terpenuhi
   - `recommend`: 1–2 dari 3 kriteria terpenuhi
