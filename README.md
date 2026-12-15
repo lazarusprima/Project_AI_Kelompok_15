@@ -86,7 +86,7 @@ pip install pandas matplotlib jupyter
   - `recommend`: **9.360 data (72,22%)**
   - `priority`: **2.880 data (22,22%)**
   - `not_recom`: **720 data (5,56%)**
-  - Rata-rata waktu inferensi murni: **0,0193 ms/data**
+  - Rata-rata waktu inferensi murni: **0,0149 ms/data**
 - **Verifikasi Konsistensi (ID3):** Ekstraksi 9 cabang aturan pohon keputusan ID3 (`D1–D9`) terbukti 100% ekuivalen dengan himpunan aturan `R1–R12`.
 
 ---
