@@ -11,8 +11,6 @@
 | Syazana Aqila Kiashatina | M0403241058 |
 | Jeslyn Angelica Widjaja | M0403241065 |
 
-> **Catatan Akademik:** Proyek ini merupakan **prototipe simulasi akademik** untuk pembelajaran sistem pakar berbasis aturan (*Rule-Based Expert System*) dan penalaran *Forward Chaining*. Hasil klasifikasi (`priority`, `recommend`, `not_recom`) bukan kebijakan resmi dan tidak digunakan sebagai dasar keputusan penerimaan peserta didik di dunia nyata.
-
 ---
 
 ## 1. Deskripsi Singkat Proyek
