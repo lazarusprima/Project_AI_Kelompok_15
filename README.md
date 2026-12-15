@@ -31,16 +31,25 @@ Penanganan kondisi khusus:
 - `no_decision`: Tidak ada aturan klasifikasi akhir yang terpenuhi.
 
 ---
-
 ## 2. Struktur Folder
-```text
-ProjectAI/
-├── Laporan Proyek Akhir KOM1327 - Kelompok 15 (P1) - Sistem Prioritas Penerimaan Pendidikan Anak.pdf   # Laporan proyek akhir final
-├── Proyek_Kecerdasan_Buatan.ipynb                                                                     # Notebook utama (dapat dijalankan ulang dari awal–akhir)
-├── souce/                                                                                             # Kumpulan literatur/referensi pendukung
-└── README.md                                                                                          # Dokumentasi proyek & panduan reproduksi
-```
 
+
+```text
+Project_AI_Kelompok_15/
+│
+├── source/
+│   ├── 11.+Farnan-OK.pdf
+│   ├── 15260.pdf
+│   ├── F2965037619.pdf
+│   └── Russel & Norvig.pdf
+│
+├── .gitignore
+├── Laporan Proyek Akhir KOM1327 - Kelompok 15 (P1) - Sistem Prioritas Penerimaan Pendidikan Anak.pdf
+├── Log Kontribusi Proyek Akhir KOM1327 - Kelompok 15 (P1) - Sistem Prioritas Penerimaan Pendidikan Anak.pdf
+├── Notebook Proyek Akhir KOM1327 - Kelompok 15 (P1) - Sistem Prioritas Penerimaan Pendidikan Anak.ipynb
+├── PPT Proyek Akhir KOM1327 - Kelompok 15 (P1) - Sistem Prioritas Penerimaan Pendidikan Anak.pdf
+└── README.md
+```
 ---
 
 ## 3. Sumber Data & Reproduksibilitas
@@ -92,4 +101,4 @@ pip install pandas matplotlib jupyter
 ---
 
 ## 6. Pengungkapan Penggunaan AI Generatif
-Sesuai ketentuan akademik KOM1327, AI generatif dimanfaatkan secara terbatas sebagai alat bantu peninjauan tata bahasa, penyelarasan struktur laporan, dan perapihan dokumentasi. Seluruh perancangan basis pengetahuan, implementasi kode Python, eksekusi eksperimen, serta verifikasi hasil dilakukan dan dipahami sepenuhnya oleh seluruh anggota Kelompok 15.
+Sesuai ketentuan akademik KOM1327, AI generatif digunakan secara terbatas sebagai alat bantu untuk memahami konsep, meninjau kode dan debugging, menyusun visualisasi, serta merapikan struktur notebook, laporan akhir, dan PPT. Seluruh implementasi, pengolahan data, pengujian, dan hasil evaluasi tetap diperiksa serta menjadi tanggung jawab seluruh anggota Kelompok 15.
